@@ -1,0 +1,26 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "8d150fccb499c38d2a94f947373c2f3c",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 451,
+        "wordingName": "cyber monday 12%",
+        "couponType": "UNIQUE",
+        "couponId": 7358210,
+        "preDisplayCouponDesc": "50%OFF",
+        "duringDisplayCouponDesc": "12%OFF",
+        "preActivityText": "Cyber Monday Sale – Up to 50% Off! COMING SOON!",
+        "duringActivityText": "Cyber Monday Deal Is Live – Enjoy 12% Off Sitewide!",
+        "showCountdown": 1,
+        "countdownEnd": 1796068800000,
+        "currentStage": "PRE",
+        "priority": 7
+      }
+    ],
+    "result": true
+  }
+]
