@@ -1,0 +1,44 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "735ca83e9168c3a95374fa54792cf13f",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 413,
+        "wordingName": "FSBL10 全场10%off",
+        "couponType": "PUBLIC",
+        "couponCode": "FSBL10",
+        "couponId": 7359197,
+        "preDisplayCodeName": "Code:",
+        "duringDisplayCodeName": "Code:",
+        "preDisplayCouponCode": "FSBL10",
+        "duringDisplayCouponCode": "FSBL10",
+        "duringDisplayCouponDesc": "10% Off",
+        "preActivityText": "10% Off Sitewide – Coming soon!",
+        "duringActivityText": "10% Off Sitewide Now live - Shop Now !",
+        "showCountdown": 1,
+        "countdownEnd": 1796067000000,
+        "currentStage": "DURING",
+        "priority": 6
+      }
+    ],
+    "result": true
+  },
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "c8f0aaa3ea49b7288a7e1c7ed1d2da5a",
+    "data": {
+      "minPurchase": 1.0,
+      "discountType": "PERCENTAGE_DISCOUNT",
+      "discountAmt": 9.0,
+      "couponCode": "FSBL10",
+      "couponPurchaseType": "AMOUNT",
+      "useMode": "SINGLE"
+    },
+    "result": true
+  }
+]
