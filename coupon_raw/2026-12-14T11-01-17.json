@@ -1,0 +1,41 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "33dff54c5a60ab340d2d4b5cefa47129",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 535,
+        "wordingName": "14号全场2小时",
+        "couponType": "PUBLIC",
+        "couponCode": "MARY10",
+        "couponId": 7365148,
+        "duringDisplayCodeName": "Code:",
+        "duringDisplayCouponCode": "MARY10",
+        "duringDisplayCouponDesc": "10%OFF",
+        "duringActivityText": "🎄 Christmas Special – Extra 10% Off Sitewide! Only 2 Hour – Shop Now!",
+        "showCountdown": 1,
+        "countdownEnd": 1797253199000,
+        "currentStage": "DURING",
+        "priority": 2
+      }
+    ],
+    "result": true
+  },
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "182278af77b94f15e7e3b0b9809bb15b",
+    "data": {
+      "minPurchase": 1.0,
+      "discountType": "PERCENTAGE_DISCOUNT",
+      "discountAmt": 9.0,
+      "couponCode": "MARY10",
+      "couponPurchaseType": "AMOUNT",
+      "useMode": "SINGLE"
+    },
+    "result": true
+  }
+]
