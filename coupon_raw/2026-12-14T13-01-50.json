@@ -1,0 +1,41 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "39914b81e2b61fdf9382a1906c01cc89",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 536,
+        "wordingName": "14号全场剩余",
+        "couponType": "PUBLIC",
+        "couponCode": "MARY08",
+        "couponId": 7364149,
+        "duringDisplayCodeName": "Code:",
+        "duringDisplayCouponCode": "MARY08",
+        "duringDisplayCouponDesc": "8%OFF",
+        "duringActivityText": "🎄 Christmas Special – Extra 8% Off Sitewide!  – Shop Now!",
+        "showCountdown": 1,
+        "countdownEnd": 1797292799000,
+        "currentStage": "DURING",
+        "priority": 3
+      }
+    ],
+    "result": true
+  },
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "354a0261208a0bcb4cae9a1050dd1fd1",
+    "data": {
+      "minPurchase": 1.0,
+      "discountType": "PERCENTAGE_DISCOUNT",
+      "discountAmt": 9.2,
+      "couponCode": "MARY08",
+      "couponPurchaseType": "AMOUNT",
+      "useMode": "SINGLE"
+    },
+    "result": true
+  }
+]
