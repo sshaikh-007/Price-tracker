@@ -1,0 +1,42 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "6c61f4254340d9fd06f0d236293affbd",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 534,
+        "wordingName": "14号全场1小时",
+        "couponType": "PUBLIC",
+        "couponCode": "MARY12",
+        "couponId": 7365147,
+        "duringDisplayCodeName": "Code:",
+        "duringDisplayCouponCode": "MARY12",
+        "duringDisplayCouponDesc": "12%OFF",
+        "preActivityText": "🎄 Christmas Special – Extra 12% Off Sitewide Coming Soon! Starts at 10:00!",
+        "duringActivityText": "🎄 Christmas Special – Extra 12% Off Sitewide! Only 1 Hour – Shop Now!",
+        "showCountdown": 1,
+        "countdownEnd": 1797245999000,
+        "currentStage": "DURING",
+        "priority": 1
+      }
+    ],
+    "result": true
+  },
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "f974857fdd6f5e7417e1832f55407c27",
+    "data": {
+      "minPurchase": 1.0,
+      "discountType": "PERCENTAGE_DISCOUNT",
+      "discountAmt": 8.8,
+      "couponCode": "MARY12",
+      "couponPurchaseType": "AMOUNT",
+      "useMode": "SINGLE"
+    },
+    "result": true
+  }
+]
