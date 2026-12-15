@@ -1,0 +1,41 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "eadf77bb631dc99f6ce5c809d33e9fde",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 555,
+        "wordingName": "圣诞沙发剩余",
+        "couponType": "PUBLIC",
+        "couponCode": "CSOFA08",
+        "couponId": 7364151,
+        "duringDisplayCodeName": "Code:",
+        "duringDisplayCouponCode": "CSOFA08",
+        "duringDisplayCouponDesc": "8%OFF",
+        "duringActivityText": "🛋️ Christmas Sofa Special – Extra 8% Off All Sofas!  – Shop Now!",
+        "showCountdown": 1,
+        "countdownEnd": 1797379199000,
+        "currentStage": "DURING",
+        "priority": 2
+      }
+    ],
+    "result": true
+  },
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "81cd2083668de8a36491c5977eb35d3c",
+    "data": {
+      "minPurchase": 1.0,
+      "discountType": "PERCENTAGE_DISCOUNT",
+      "discountAmt": 9.2,
+      "couponCode": "CSOFA08",
+      "couponPurchaseType": "QUANTITY",
+      "useMode": "SINGLE"
+    },
+    "result": true
+  }
+]
