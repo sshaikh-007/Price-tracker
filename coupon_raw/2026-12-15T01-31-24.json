@@ -1,0 +1,28 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "5e9cc93a82167860c8f4f734b69f52cc",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 550,
+        "wordingName": "圣诞沙发1小时",
+        "couponType": "PUBLIC",
+        "couponCode": "CSOFA12",
+        "couponId": 7364150,
+        "duringDisplayCodeName": "Code:",
+        "duringDisplayCouponCode": "CSOFA12",
+        "duringDisplayCouponDesc": "12%OFF",
+        "preActivityText": "Christmas Sofa Special – Up to 12% Extra Off Sofas Coming Soon!",
+        "duringActivityText": "🛋️ Christmas Sofa Special – Extra 12% Off All Sofas! Only 1 Hour – Shop Now!",
+        "showCountdown": 1,
+        "countdownEnd": 1797328800000,
+        "currentStage": "PRE",
+        "priority": 0
+      }
+    ],
+    "result": true
+  }
+]
