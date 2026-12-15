@@ -1,0 +1,41 @@
+[
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "f72bf7ead2c6f3b45f3ec478a43e39c7",
+    "data": [
+      {
+        "skuSourceId": 1784025,
+        "hasWording": true,
+        "wordingId": 554,
+        "wordingName": "圣诞沙发2小时",
+        "couponType": "PUBLIC",
+        "couponCode": "CSOFA10",
+        "couponId": 7365149,
+        "duringDisplayCodeName": "Code:",
+        "duringDisplayCouponCode": "CSOFA10",
+        "duringDisplayCouponDesc": "10%OFF",
+        "duringActivityText": "🛋️ Christmas Sofa Special – Extra 10% Off All Sofas! Only 2 Hour – Shop Now!",
+        "showCountdown": 1,
+        "countdownEnd": 1797339599000,
+        "currentStage": "DURING",
+        "priority": 1
+      }
+    ],
+    "result": true
+  },
+  {
+    "code": 200,
+    "msg": "ok",
+    "traceId": "6ec006c449765148fa29c4540ff18b5e",
+    "data": {
+      "minPurchase": 1.0,
+      "discountType": "PERCENTAGE_DISCOUNT",
+      "discountAmt": 9.0,
+      "couponCode": "CSOFA10",
+      "couponPurchaseType": "QUANTITY",
+      "useMode": "SINGLE"
+    },
+    "result": true
+  }
+]
